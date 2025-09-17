@@ -1,0 +1,7 @@
+ELASTIC_SEARCH_CONFIG = [
+    {
+        'use_ssl': False,
+        'host': 'elasticsearch',
+        'port': 9200
+    }
+]

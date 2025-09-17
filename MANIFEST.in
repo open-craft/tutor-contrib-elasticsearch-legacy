@@ -1,0 +1,2 @@
+recursive-include tutor_elasticsearch/patches *
+recursive-include tutor_elasticsearch/templates *
